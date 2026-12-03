@@ -1,0 +1,38 @@
+# --- secrets: never commit ---
+.env
+.env.*
+!.env.example
+*.key
+GEMINI_API_KEY
+SUNO_API_KEY
+
+# --- media: too large for git, and source footage is licensed to its owner ---
+input/
+clips/
+work/
+music/*.mp3
+music/*.wav
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.m4a
+
+# --- generated deliverables (videos regenerate from source) ---
+frida_posts/**/*.mp4
+logs/
+
+# --- model weights: downloaded on setup, see README ---
+models/
+*.tflite
+*.task
+
+# --- python ---
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# --- macOS ---
+.DS_Store
